@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26.703 26.703">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 1.703px;
+      }
+
+      .cls-1, .cls-2 {
+        fill: none;
+        stroke: #b72126;
+        stroke-linecap: round;
+        stroke-linejoin: bevel;
+      }
+
+      .cls-2 {
+        stroke-width: 2.476px;
+      }
+    </style>
+  </defs>
+  <line class="cls-2" x1="4.352" y1="22.352" x2="22.352" y2="4.352"/>
+  <line class="cls-2" x1="22.352" y1="22.352" x2="4.352" y2="4.352"/>
+  <rect class="cls-1" x=".852" y=".852" width="25" height="25" rx="2.942" ry="2.942"/>
+</svg>

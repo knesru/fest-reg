@@ -1,0 +1,34 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+/.idea
+/.vagrant
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+.env
+.env.backup
+.env.*.local
+/cypress/videos
+/cypress/screenshots
+/cypress/downloads
+/cypress.env.json
+
+# PHPUnit
+.phpunit.result.cache
+
+# IDE / editor
+/.vscode
+/.cursor
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Локальные дампы и отладочные артефакты
+/auto_2022.json
+/public/logp.txt
